@@ -1,0 +1,41 @@
+* {
+    text-align: center;
+    background-color: aqua;
+}
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+.tooltiptext {
+    visibility: hidden;
+    position: absolute;
+    width: 120px;
+    background-color: palevioletred;
+    color: black;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0px;
+    z-index: 1;
+    bottom: 100%;
+    left: -35%;
+    margin-left: -70px;
+    opacity: 0;
+    transition: opacity 2s;
+}
+.tooltiptext::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    margin-top: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent transparent transparent palevioletred;
+
+}
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+    opacity: 1;
+}
